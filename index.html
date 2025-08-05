@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vice Life RP - Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      margin: 0;
+      background: #0f0f1a;
+      color: #e0e0f0;
+    }
+    header {
+      background: linear-gradient(to right, #ff007f, #3a00ff);
+      padding: 1rem;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      background: #1c1c2e;
+      padding: 0.75rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .status-box {
+      background: #1f1f30;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #2b2b3d;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      margin-top: 0.5rem;
+      margin-bottom: 1rem;
+      padding: 0.75rem;
+      background: #15151f;
+      color: white;
+      border: 1px solid #444;
+      border-radius: 5px;
+    }
+    button {
+      background: #ff007f;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #cc0066;
+    }
+  </style>
+</head>
+<body>
+  <header>Vice Life Roleplay - Portal</header>
+  <nav>
+    <a href="#login">Login / Register</a>
+    <a href="#characters">Characters</a>
+    <a href="#factions">Factions</a>
+    <a href="#status">Server Status</a>
+    <a href="#forum">Forum</a>
+  </nav>
+  <main>
+    <section id="status" class="status-box">
+      <h2>Server Status</h2>
+      <p>Status: <strong>Online</strong></p>
+      <p>Players: <strong>42 / 64</strong></p>
+      <p>Restart Times: 12:00, 16:00, 00:00</p>
+    </section>
+
+    <section id="characters">
+      <h2>Your Characters</h2>
+      <div class="grid">
+        <div class="card">Character 1: John Doe</div>
+        <div class="card">Character 2: Eva Nilsson</div>
+        <!-- Add more characters dynamically -->
+      </div>
+    </section>
+
+    <section id="factions">
+      <h2>Factions</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Illegal Factions</h3>
+          <a href="#your-apps">Your Applications</a><br>
+          <a href="#create-app">Create Application</a>
+        </div>
+        <div class="card">
+          <h3>Legal Factions</h3>
+          <a href="#your-apps">Your Applications</a><br>
+          <a href="#create-app">Create Application</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="create-app">
+      <h2>Create Faction Application</h2>
+      <form>
+        <label>Character Name:</label>
+        <input type="text" name="character" placeholder="First Last">
+
+        <label>Faction Name:</label>
+        <input type="text" name="faction">
+
+        <label>Discord Name:</label>
+        <input type="text" name="discord">
+
+        <label>Forum Link:</label>
+        <input type="url" name="forum">
+
+        <label>Request Type:</label>
+        <select name="type">
+          <option value="gang">Gang</option>
+          <option value="business">Business</option>
+          <option value="leadership">Leadership Position</option>
+          <option value="other">Other</option>
+        </select>
+
+        <button type="submit">Submit Application</button>
+      </form>
+    </section>
+
+    <section id="your-apps">
+      <h2>Your Applications</h2>
+      <div class="card">
+        <p><strong>Faction:</strong> Neon Serpents</p>
+        <p><strong>Status:</strong> Under Review</p>
+        <a href="#">View Application</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
